@@ -94,4 +94,4 @@ Computational drug design study addressing the global COVID-19 pandemic caused b
 
 <br/>
 
-[![Mehwish's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mehwish55&show_icons=true&theme=radical)](https://github.com/Mehwish55)
+[![GitHub](https://img.shields.io/badge/GitHub-Mehwish55-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mehwish55)
