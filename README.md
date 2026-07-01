@@ -1,124 +1,97 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" height="30px" width="30px"> I'm Mehwish Shafiq</h1>
-<h3 align="center">Bioinformatics Researcher</h3>
+<h1 align="center">Hi 👋, I'm Mehwish Shafiq</h1>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=Mehwish55">
-    <img src="https://komarev.com/ghpvc/?username=Mehwish55&label=Profile%20views&color=00FFFF&style=flat-square" alt="Mehwish55's profile views" />
-  </a>
-</p>
-
-## 📌 About Me
-- About Me
-- I'm a Bioinformatics and Computational Biology Researcher based in Germany, holding an MPhil in Biotechnology, with a focus on computational biology, bioinformatics, and software development for life sciences. My work sits at the intersection of molecular biology, computational research, and software engineering, transforming complex biological data into actionable insights for drug discovery and biomedical research.
-- I have authored multiple peer-reviewed publications and bring hands-on experience designing computational workflows, developing bioinformatics pipelines, analyzing high-throughput sequencing data, and building scalable software for biological research.
-- I'm passionate about applying modern software engineering practices to solve complex biological and scientific challenges, automating research workflows and developing tools that bridge biology and technology.
-- Core Expertise
-- Bioinformatics & Computational Biology
-- Computational Drug Discovery
-- Structural Bioinformatics: Molecular Docking & Molecular Modeling
-- Molecular Biology & Biotechnology
-- Genomics & Transcriptomics: RNA-seq Analysis, Differential Gene Expression
-- Functional Enrichment Analysis (GO/KEGG)
-- Bioinformatics Pipeline Development
-- High-Throughput Biological Data Analysis
-- Scientific Software Development & Computing
-- Scientific Research & Peer-Reviewed Publications
-- 📍 Germany | 🎓 MPhil in Biotechnology
-
-
-## 🧠 My Focus Areas
-- Bioinformatics
-- Computational Biology
-- Software Development
-- Computational Drug Discovery
-- Structural Bioinformatics
-- Molecular Biology
-- Biotechnology
-- Genomics & Transcriptomics
-- RNA-seq Analysis
-- Differential Gene Expression Analysis
-- Bioinformatics Pipeline Development
-- Molecular Docking & Molecular Modeling
-- High-Throughput Biological Data Analysis
-- Functional Enrichment Analysis (GO/KEGG)
-- Scientific Computing
-- Scientific Research & Peer-Reviewed Publications
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/Mehwish55">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Mehwish55&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="Mehwish55's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=Mehwish55&theme=radical&hide_border=true&cache_seconds=86400" alt="Mehwish55's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Mehwish55&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Mehwish Shafiq's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Mehwish55&theme=radical&radius=10" alt="Mehwish55's Activity Graph" />
-</p>
-
-
-## 🛠️ Languages & Tools
-
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-ar21.svg" alt="Rust" width="40" />
-
-</p>
-
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
-
-</p>
-
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
-
-</p>
-
-<h3 align="center">DevOps & Cloud</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />
-
-</p>
-
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
-
+Bioinformatics & Computational Biology Researcher based in Germany, with an MPhil in Biotechnology.<br/>
+I combine molecular biology, computational research, and software engineering to turn complex biological data into actionable insights for drug discovery and biomedical research.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mehwish55">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Mehwish55&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
+My expertise spans computational drug discovery, structural bioinformatics, genomics, transcriptomics, molecular modeling, and scientific software development. I've authored multiple peer-reviewed publications and built computational workflows, bioinformatics pipelines, and scalable applications that support biological research and data analysis.
 </p>
-
-## 🔗 Connect with Me
-<p align="center">
-  <a href="linkedin.com/in/mehwish-shafiq-7a5370193"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Mehwish Shafiq's LinkedIn"/></a>&nbsp;&nbsp;
-  <a href="mehwishshafiq"><img align="center" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white&color=FF00FF" alt="Mehwish Shafiq's Twitter"/></a>&nbsp;&nbsp;
-  <a href="mailto:mehwishshafiq091@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Mehwish Shafiq's Email"/></a>
-</p>
-
-## 💬 Quote
-> "Biology is the most powerful technology ever created. DNA is software, proteins are hardware, cells are factories." 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+  <img src="https://komarev.com/ghpvc/?username=Mehwish55&label=Profile%20views&color=0e75b6&style=flat" alt="Mehwish55" />
+  <a href="https://www.linkedin.com/in/mehwish-shafiq-7a5370193/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-<p align="center"><a href="https://www.buymeacoffee.com/Mehwish55" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+- 🔬 I'm currently working on **genomics, proteomics, and transcriptomics analysis** to identify patterns, gene functions, mutations, and disease associations
+- 🧬 Experienced in **RNA-seq analysis, differential gene expression, and functional enrichment (GO/KEGG)** pipelines
+- 💊 Background in **computational drug discovery**, molecular docking, and molecular modeling
+- 🧫 Skilled in developing and maintaining **bioinformatics pipelines** for high-throughput biological data analysis
+- 📄 Author of multiple **peer-reviewed research publications** in computational biology
 
+<h2>Experience</h2>
+
+**Bioinformatics Scientist** — BioNTech SE · Full-time
+*Mar 2024 – Present · Hybrid*
+Analyzing large-scale datasets such as genomics, proteomics, and transcriptomics data to identify patterns, gene functions, mutations, and disease associations. Develop and maintain bioinformatics pipelines for high-throughput biological data analysis.
+
+**Data Scientist** — Bioptimus · Full-time
+*Oct 2022 – Feb 2024 · On-site*
+Analyzed complex biological data from genomics, proteomics, and transcriptomics to identify patterns and biological insights. Performed genomic and sequence analysis to support research workflows.
+
+<h2>Education</h2>
+
+**Kinnaird College for Women University, Lahore**
+MPhil, Biotechnology · 2019 – 2021
+Focus: Good Manufacturing Practice (GMP) and Manual Testing
+
+**Volkshochschule Düsseldorf**
+B1, Deutsch
+
+<h2>Projects</h2>
+
+**[Computer-Aided Drug Designing of Ocimum Basilicum Compounds as Therapeutic](https://github.com/Mehwish55/Mehwish55/tree/main)**
+*Apr 2022 – Oct 2022 · Associated with Bioptimus*
+Computational drug design study addressing the global COVID-19 pandemic caused by SARS-CoV-2, using in-silico methods to screen therapeutic compounds from Ocimum basilicum.
+`Good Manufacturing Practice (GMP)` `Manual Testing` `Molecular Docking`
+
+<h2>Skills & Tools</h2>
+
+<h4>Programming & Scripting</h4>
+
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Shell Scripting](https://img.shields.io/badge/Shell%20Scripting-89E051?style=for-the-badge&logo=gnubash&logoColor=black)
+
+<h4>Genomics & Transcriptomics</h4>
+
+![RNAseq](https://img.shields.io/badge/RNAseq-4B8BBE?style=for-the-badge)
+![DESeq2](https://img.shields.io/badge/DESeq2-2E8B57?style=for-the-badge)
+![limma](https://img.shields.io/badge/limma-6A5ACD?style=for-the-badge)
+![HISAT2](https://img.shields.io/badge/HISAT2-336791?style=for-the-badge)
+![SAMtools](https://img.shields.io/badge/SAMtools-005C99?style=for-the-badge)
+![FastP](https://img.shields.io/badge/FastP-FF8C00?style=for-the-badge)
+![GEOquery](https://img.shields.io/badge/GEOquery-8B4513?style=for-the-badge)
+![Next--Generation Sequencing](https://img.shields.io/badge/NGS-1E90FF?style=for-the-badge)
+![Differential Gene Expression](https://img.shields.io/badge/Differential%20Gene%20Expression-556B2F?style=for-the-badge)
+![Functional Enrichment](https://img.shields.io/badge/Functional%20Enrichment-8FBC8F?style=for-the-badge)
+
+<h4>Structural Biology & Drug Discovery</h4>
+
+![Molecular Modeling](https://img.shields.io/badge/Molecular%20Modeling-A0522D?style=for-the-badge)
+![Molecular Docking](https://img.shields.io/badge/Molecular%20Docking-CD853F?style=for-the-badge)
+![MOE](https://img.shields.io/badge/MOE-4682B4?style=for-the-badge)
+![Drug Discovery](https://img.shields.io/badge/Drug%20Discovery-B22222?style=for-the-badge)
+![Proteomics](https://img.shields.io/badge/Proteomics-483D8B?style=for-the-badge)
+
+<h4>Biology & Lab</h4>
+
+![Molecular Cloning](https://img.shields.io/badge/Molecular%20Cloning-2F4F4F?style=for-the-badge)
+![Functional Genomics](https://img.shields.io/badge/Functional%20Genomics-708090?style=for-the-badge)
+![Organoids](https://img.shields.io/badge/Organoids-800080?style=for-the-badge)
+![Molecular & Cellular Biology](https://img.shields.io/badge/Molecular%20%26%20Cellular%20Biology-8B0000?style=for-the-badge)
+![Computational Biology](https://img.shields.io/badge/Computational%20Biology-006400?style=for-the-badge)
+
+<h4>Tools & Software</h4>
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![ggplot](https://img.shields.io/badge/ggplot2-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Word](https://img.shields.io/badge/Microsoft%20Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
+![PowerPoint](https://img.shields.io/badge/Microsoft%20PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
+
+<br/>
+
+[![Mehwish's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mehwish55&show_icons=true&theme=radical)](https://github.com/Mehwish55)
