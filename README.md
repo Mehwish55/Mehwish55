@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:2E8B57&height=200&section=header&text=Mehwish%20Shafiq&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Bioinformatics%20%26%20Computational%20Biology&descAlignY=65&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:2E8B57&height=200&section=header&text=Mehwish%20Shafiq&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Bioinformatics%20and%20Computational%20Biology&descAlignY=65&descSize=18" width="100%"/>
 </p>
 
 <h3 align="center">Hi 👋, welcome to my profile!</h3>
