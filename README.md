@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:2E8B57&height=200&section=header&text=Mehwish%20Shafiq&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Bioinformatics%20and%20Computational%20Biology&descAlignY=65&descSize=18" width="100%"/>
 </p>
 
-<h3 align="center">Hi 👋, welcome to my profile!</h3>
+<h3 align="center">Hi 👋, Welcome to my profile!</h3>
 
 <p align="center">
 Bioinformatics & Computational Biology Researcher based in Germany, with an MPhil in Biotechnology.<br/>
@@ -38,21 +38,37 @@ Analyzing large-scale datasets such as genomics, proteomics, and transcriptomics
 *Oct 2022 – Feb 2024 · On-site*
 Analyzed complex biological data from genomics, proteomics, and transcriptomics to identify patterns and biological insights. Performed genomic and sequence analysis to support research workflows.
 
-<h2>Education</h2>
-
-**Kinnaird College for Women University, Lahore**
-MPhil, Biotechnology · 2019 – 2021
-Focus: Good Manufacturing Practice (GMP) and Manual Testing
-
-**Volkshochschule Düsseldorf**
-B1, Deutsch
-
 <h2>Projects</h2>
 
-**[Computer-Aided Drug Designing of Ocimum Basilicum Compounds as Therapeutic](https://github.com/Mehwish55/Mehwish55/tree/main)**
-*Apr 2022 – Oct 2022 · Associated with Bioptimus*
-Computational drug design study addressing the global COVID-19 pandemic caused by SARS-CoV-2, using in-silico methods to screen therapeutic compounds from Ocimum basilicum.
-`Good Manufacturing Practice (GMP)` `Manual Testing` `Molecular Docking`
+**[Computer-Aided Drug Designing of Ocimum basilicum Compounds as Therapeutic Agents against RdRp of SARS-CoV2](https://btjournal.com/index.php/fbt/article/view/5)**
+*Futuristic Biotechnology · Dec 2022 · Associated with Bioptimus*
+Computational drug design study addressing the global COVID-19 pandemic caused by SARS-CoV-2, identifying potential anti-viral agents from Ocimum basilicum against RdRp.
+`Molecular Docking` `Drug Discovery` `Computational Biology`
+
+**Computational Prediction of Nigella sativa Compounds as Potential Drug Agents for Targeting Spike Protein of SARS-CoV-2**
+*Pakistan Biomedical Journal · Mar 2023*
+In-silico screening of Nigella sativa compounds as potential drug agents targeting the spike protein of SARS-CoV-2.
+`Molecular Docking` `Drug Discovery`
+
+**Computational Prediction of Cymbopogon Citratus Compounds as Promising Inhibitors of Main Protease of SARS-CoV-2**
+*Futuristic Biotechnology · Jun 2022*
+Investigated the potential of Cymbopogon citratus compounds as inhibitors of the SARS-CoV-2 main protease using computational methods.
+`Molecular Docking` `Drug Discovery`
+
+**An Overview on the Production of Therapeutics and their Applications**
+*Journal of Biomedical and Pharmaceutical Sciences · Jul 2023*
+Review covering how dysfunction in human cell protein production can lead to disease, and how therapeutics are developed and applied to address it.
+`Proteomics` `Drug Discovery`
+
+**An Overview of the Applications of Nanomaterials and Nanodevices in the Food Industry**
+*Foods · Feb 2020*
+Review of nanotechnology applications in food packaging, processing, and the enhancement of nutritional value and shelf life.
+`Computational Biology`
+
+**Restoring Vision by Regenerative Medicine Using Stem Cell: A Review**
+*Journal of Biomolecular Research & Therapeutics · Dec 2018*
+Review of regenerative medicine and stem cell approaches for restoring vision.
+`Molecular & Cellular Biology`
 
 <h2>Skills & Tools</h2>
 
