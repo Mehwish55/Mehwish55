@@ -20,6 +20,7 @@ My expertise spans computational drug discovery, structural bioinformatics, geno
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Mehwish55&label=Profile%20views&color=0e75b6&style=flat" alt="Mehwish55" />
   <a href="https://www.linkedin.com/in/mehwish-shafiq-7a5370193/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Location-Germany-2E8B57?style=flat&logo=googlemaps&logoColor=white" alt="Location: Germany"/>
 </p>
 
 - 🔬 I'm currently working on **genomics, proteomics, and transcriptomics analysis** to identify patterns, gene functions, mutations, and disease associations
