@@ -1,4 +1,8 @@
-<h1 align="center">Hi 👋, I'm Mehwish Shafiq</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:2E8B57&height=200&section=header&text=Mehwish%20Shafiq&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Bioinformatics%20%26%20Computational%20Biology&descAlignY=65&descSize=18" width="100%"/>
+</p>
+
+<h3 align="center">Hi 👋, welcome to my profile!</h3>
 
 <p align="center">
 Bioinformatics & Computational Biology Researcher based in Germany, with an MPhil in Biotechnology.<br/>
@@ -7,6 +11,10 @@ I combine molecular biology, computational research, and software engineering to
 
 <p align="center">
 My expertise spans computational drug discovery, structural bioinformatics, genomics, transcriptomics, molecular modeling, and scientific software development. I've authored multiple peer-reviewed publications and built computational workflows, bioinformatics pipelines, and scalable applications that support biological research and data analysis.
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E8B57&center=true&vCenter=true&width=650&lines=Analyzing+Genomics+%26+Transcriptomics+Data;RNA-seq+%7C+DESeq2+%7C+Functional+Enrichment;Computational+Drug+Discovery+%26+Molecular+Docking;Building+Bioinformatics+Pipelines" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -95,3 +103,7 @@ Computational drug design study addressing the global COVID-19 pandemic caused b
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mehwish55-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mehwish55)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E8B57,100:0e75b6&height=100&section=footer" width="100%"/>
+</p>
