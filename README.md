@@ -6,7 +6,7 @@
 
 <p align="center">
 Bioinformatics & Computational Biology Researcher based in Germany, with an MPhil in Biotechnology.<br/>
-I combine molecular biology, computational research, and software engineering to turn complex biological data into actionable insights for drug discovery and biomedical research.
+I combine molecular biology, computational research, and software engineering to turn complex biological data into actionable insights for biological discovery and innovation.
 </p>
 
 <p align="center">
