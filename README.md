@@ -31,7 +31,7 @@ My expertise spans computational drug discovery, structural bioinformatics, geno
 
 <h2>Experience</h2>
 
-**Bioinformatics Scientist** — BioNTech SE · Full-time
+**Bioinformatics Scientist** — MindVista US · Full-time
 *Mar 2024 – Present · Hybrid*
 Analyzing large-scale datasets such as genomics, proteomics, and transcriptomics data to identify patterns, gene functions, mutations, and disease associations. Develop and maintain bioinformatics pipelines for high-throughput biological data analysis.
 
